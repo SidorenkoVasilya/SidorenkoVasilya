@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there, Я Василя́ — системный аналитик с юридическим бэкграундом.👋
 
-<!--
-**SidorenkoVasilya/SidorenkoVasilya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Что меня вдохновляет:
+- хочу видеть реальный результат своей работы и понимать, как всё устроено "под капотом";
+- любопытство к внутреннему устройству систем.
+  
+Благодаря юридическому опыту я:
+- говорю на одном языке со стейкхолдерами и быстро погружаюсь в новую предметную область;
+- структурированно и детально прорабатываю требования.
 
-Here are some ideas to get you started:
+Владею: User Story, UML(Use Case, Sequence diagram), BPMN, ER-диаграмма, REST, JSON, SOAP, XML, Swagger, SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Моя мотивация - создавать продукт, который будет решать проблемы бизнеса и приносить пользу.
+
+Контакты:  
+Telegram: https://t.me/vasilechek_11  
+E-mail: gaynullina.vasilya@gmail.com
